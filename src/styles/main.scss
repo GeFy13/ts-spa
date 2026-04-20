@@ -1,0 +1,100 @@
+$bg-start: #c0daf1;
+$bg-end: #91ce8c;
+$panel-bg: rgba(255, 255, 255, 0.88);
+$text: #1b2a3a;
+$accent: #45a2ef;
+$accent-dark: #3075cf;
+$frame: #27445d;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  color: $text;
+  min-height: 100vh;
+  background: linear-gradient(145deg, $bg-start, $bg-end);
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.viewer {
+  width: 100%;
+  background: $panel-bg;
+  border: 1px solid rgba(39, 68, 93, 0.2);
+  border-radius: 20px;
+  box-shadow: 0 18px 45px rgba(25, 42, 59, 0.12);
+  padding: 24px;
+}
+
+.title {
+  margin: 0 0 20px;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
+.viewer-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px;
+}
+
+.arrow {
+  width: 52px;
+  height: 52px;
+  border: none;
+  border-radius: 999px;
+  background: $accent;
+  color: #fff;
+  font-size: 28px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+
+  &:hover {
+    background: $accent-dark;
+    transform: scale(1.06);
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+.image-frame {
+  min-height: 280px;    
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(243, 247, 251, 0.8));
+  overflow: auto;
+}
+
+.image {
+  display: block;
+  max-width: 100%;
+}
+
+.slider-block {
+  margin-top: 20px;
+  display: grid;
+  gap: 8px;
+}
+
+.slider-label {
+  font-weight: 600;
+}
+
+.slider {
+  width: 100%;
+  accent-color: $frame;
+}
